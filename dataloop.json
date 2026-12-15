@@ -1,5 +1,5 @@
 {
-  "version": "0.3.2",
+  "version": "0.3.3",
   "name": "embeding-clustering",
   "displayName": "Dataset Clustering",
   "description": "Tab for clustering and visualization of embeddings",
@@ -14,7 +14,7 @@
   "codebase": {
     "type": "git",
     "gitUrl": "https://github.com/dataloop-ai-apps/clustering-tab.git",
-    "gitTag": "0.3.2"
+    "gitTag": "0.3.3"
   },
   "components": {
     "panels": [
@@ -69,6 +69,7 @@
         "moduleName": "tensorboard",
         "panelNames": ["tensorboard"],
         "initParams": {},
+        "botUserName": "tab-apps@dataloop.ai",
         "runtime": {
           "podType": "highmem-l",
           "numReplicas": 1,
@@ -90,6 +91,5 @@
         "maxAttempts": 3
       }
     ]
-  },
-  "trusted": true
+  }
 }
