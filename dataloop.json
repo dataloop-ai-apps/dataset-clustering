@@ -71,7 +71,7 @@
         "initParams": {},
         "botUserName": "tab-apps@dataloop.ai",
         "runtime": {
-          "podType": "highmem-l",
+          "podType": "regular-s",
           "numReplicas": 1,
           "concurrency": 10,
           "runnerImage": "hub.dataloop.ai/dataloop-sys-apps/piper/agent/runner/dataset-clustering:2.1.24",
